@@ -1,0 +1,19 @@
+server {
+    listen {{ nginx_port }};
+    server_name {{ app_name }};
+
+    root {{ root_dir }};
+    index index.html;
+
+    charset utf-8;
+
+    access_log /var/log/nginx/{{ app_name }}.access.log;
+    error_log  /var/log/nginx/{{ app_name }}.error.log;
+
+    add_header X-App-Name "{{ app_name }}" always;
+    add_header X-App-Port "{{ nginx_port }}" always;
+
+    location / {
+        try_files $uri $uri/ =404;
+    }
+}

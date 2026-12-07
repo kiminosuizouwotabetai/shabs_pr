@@ -1,0 +1,28 @@
+BECOME password: 
+
+PLAY [Configure a custom Nginx site] *******************************************
+
+TASK [Gathering Facts] *********************************************************
+ok: [ubuntu]
+
+TASK [Create the site directory] ***********************************************
+changed: [ubuntu]
+
+TASK [Render the site page] ****************************************************
+changed: [ubuntu]
+
+TASK [Render the Nginx site configuration] *************************************
+changed: [ubuntu]
+
+TASK [Enable the Nginx site] ***************************************************
+changed: [ubuntu]
+
+TASK [Validate the Nginx configuration] ****************************************
+ok: [ubuntu]
+
+TASK [Reload Nginx] ************************************************************
+changed: [ubuntu]
+
+PLAY RECAP *********************************************************************
+ubuntu                     : ok=7    changed=5    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+

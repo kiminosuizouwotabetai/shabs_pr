@@ -1,0 +1,12 @@
+HTTP/1.1 200 OK
+Server: nginx/1.24.0 (Ubuntu)
+Date: Mon, 07 Dec 2026 09:45:51 GMT
+Content-Type: text/html; charset=utf-8
+Content-Length: 3589
+Last-Modified: Mon, 07 Dec 2026 09:45:17 GMT
+Connection: keep-alive
+ETag: "6b16802d-e05"
+X-App-Name: shabs-new
+X-App-Port: 8081
+Accept-Ranges: bytes
+

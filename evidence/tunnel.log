@@ -1,0 +1,11 @@
+$ ssh -N -L 18081:127.0.0.1:8081 -p 2222 kimino@127.0.0.1
+$ curl -fsS -D evidence/tunnel-headers.txt http://127.0.0.1:18081/
+HTTP/1.1 200 OK
+Server: nginx/1.24.0 (Ubuntu)
+Content-Type: text/html; charset=utf-8
+X-App-Name: shabs-new
+X-App-Port: 8081
+    <title>shabs-new</title>
+        <h1>shabs-new</h1>
+                <dd>8081</dd>
+                <dd>/var/www/shabs-new</dd>
